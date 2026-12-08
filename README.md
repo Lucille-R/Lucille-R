@@ -1,4 +1,4 @@
-<img src="banniere.png" alt="Lucille Richard — De la comptabilité au code — 18 ans à utiliser des logiciels métiers. Aujourd’hui, j’apprends à les construire." width="100%" />
+<img src="banniere.png" alt="Lucille Richard — De la comptabilité au code — Développeuse full-stack orientée back-end · JavaScript · Node.js · Express · PostgreSQL · Java" width="100%" />
 
 
 <p align="center"><img alt="Bienvenue ! Concevoir les outils plutôt que les utiliser. Au plaisir d’échanger !" src="https://readme-typing-svg.demolab.com?font=Fira+Sans&weight=600&size=22&pause=1000&color=F16E7C&center=true&vCenter=true&width=600&lines=Bienvenue%20!;Concevoir%20les%20outils%20plut%C3%B4t%20que%20les%20utiliser;Au%20plaisir%20d%E2%80%99%C3%A9changer%20!" /></p>
