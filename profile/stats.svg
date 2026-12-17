@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Statistiques GitHub de Lucille-R, Rank: B</title>
-        <desc id="descId">Total d&#39;&#233;toiles: 0, Total des Commits  (L&#39;ann&#233;e derni&#232;re) : 380, Total des PRs: 108, Nombre total d&#39;incidents: 19, Contribu&#233; &#224; (l&#39;ann&#233;e derni&#232;re): 5</desc>
+        <desc id="descId">Total d&#39;&#233;toiles: 0, Total des Commits  (L&#39;ann&#233;e derni&#232;re) : 387, Total des PRs: 109, Nombre total d&#39;incidents: 19, Contribu&#233; &#224; (l&#39;ann&#233;e derni&#232;re): 5</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 145.75183793102693;
+        stroke-dashoffset: 145.27754258347812;
       }
     }
   
@@ -184,7 +184,7 @@
         x="274.01"
         y="12.5"
         data-testid="commits"
-      >380</text>
+      >387</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -199,7 +199,7 @@
         x="274.01"
         y="12.5"
         data-testid="prs"
-      >108</text>
+      >109</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
